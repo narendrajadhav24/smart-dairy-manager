@@ -1,11 +1,13 @@
+
 {
   "name": "dairy-management-backend",
   "version": "1.0.0",
-  "description": "Backend API for Dairy Management System",
+  "description": "Backend API for Smart Dairy Manager",
   "main": "src/server.js",
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "nodemon src/server.js"
+    "start": "node src/local.js",
+    "dev": "nodemon src/local.js",
+    "migrate": "node src/run-migrations.js"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
